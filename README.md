@@ -29,4 +29,4 @@ log_monitor.sh # Script to scan and alert based on system logs
 ## 🧑‍💻 Author
 **Osama Faisal**  
 Cloud & DevOps Engineer Intern  
-[LinkedIn Profile](https://www.linkedin.com/in/i-im-osamafaisal)
+[LinkedIn Profile](https://www.linkedin.com/in/i-am-osama-faisal/)
